@@ -1,0 +1,11 @@
+pinn_predictions/
+training_data/
+training_data_2019_beststations/
+nn2_results_package/
+nn2_results_package-2/
+__pycache__/
+.DS_Store
+*.pth
+*.png
+synced/
+old/

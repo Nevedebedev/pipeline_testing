@@ -1,0 +1,4 @@
+test,threshold,TP,FP,TN,FN,precision,recall,f1,false_alarm_rate,missed_event_rate,pass,avg_peak_error_pct,max_peak_error_pct,min_peak_error_pct,exposure_error_pct
+exceedance_detection,9.0,50.0,18924.0,23516.0,108.0,0.002635184989986297,0.31645569620253167,0.0052268450763119385,0.44590009425070687,0.6835443037974683,False,,,,
+peak_accuracy,,,,,,,,,,,,117.13765911432428,545.8231680628759,10.619706151440456,
+exposure_estimation,,,,,,,,,,,,,,,14925.316455696202

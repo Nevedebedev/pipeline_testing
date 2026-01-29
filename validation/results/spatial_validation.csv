@@ -1,0 +1,5 @@
+test,method,held_out_mae,training_mae,gap_pct,pass,note,n_tests,avg_gap_pct,max_gap_pct,cluster_a_mae,cluster_b_mae,mean_mae,std_mae,cv_pct
+leave_one_out,Leave-One-Out,0.171,0.166,2.9,True,Results from NN2 training,,,,,,,,
+leave_two_out,Leave-Two-Out,,,,,,36.0,33.99122112515045,94.83216986367088,,,,,
+geographic_clustering,Geographic Clustering,,,38.304618594525486,,,,,,7.044808835555204,9.743295990728058,,,
+per_sensor_analysis,Per-Sensor Analysis,,,,,,,,,,,8.543968366206789,4.099443742356498,47.98055852559882

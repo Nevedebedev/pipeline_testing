@@ -1,0 +1,4 @@
+test,mean_error,std_error,ci_lower,ci_upper,pi_lower,pi_upper,coverage,shapiro_stat,shapiro_pvalue,skewness,kurtosis,median_error,iqr,hourly_error_range,monthly_error_range,lag1_autocorr
+prediction_intervals,-8.231102554356742,6.458635772926055,-8.28323374927716,-8.168462053162294,-22.70569161553981,0.11150622499999976,0.949997652471947,,,,,,,,,
+error_distribution,,,,,,,,0.7227625549527301,6.4565472419435264e-68,2.253927732537458,77.29411373734571,-7.729819446200263,7.968207908563377,,,
+error_patterns,,,,,,,,,,,,,,1.4666701399976318,3.654463119158385,0.29577111026484293

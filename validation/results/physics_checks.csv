@@ -1,0 +1,4 @@
+test,pinn_cv,actual_cv,mass_ratio,variation_ratio,r2_actual,r2_pinn,sigma_actual_km,sigma_pinn_km,decay_violations_actual,decay_violations_pinn,total_pairs,correlation_actual,correlation_pinn,pass
+mass_conservation,40.36993180016756,245.21570117951418,26.040960481237175,0.16463028919430445,,,,,,,,,,
+plume_shape,,,,,0.15126512806464165,-9.204552231523166e-09,14.730488253288645,122904.70902301563,,,,,,
+concentration_decay,,,,,,,,,2.0,2.0,8.0,-0.3070265990310208,0.6001574590490873,True
